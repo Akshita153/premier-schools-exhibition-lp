@@ -1,5 +1,5 @@
 
-/* ---------- Tokens ---------- */
+/* ---------- Global Variables ---------- */
 :root {
   --navy-900: #030E3B;
   --navy-800: #000E38;
@@ -55,7 +55,7 @@ button, input, select {
 
 button { cursor: pointer; background: none; border: none; color: inherit; }
 
-/* ---------- Utilities ---------- */
+/* Utilities  */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -214,7 +214,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   border-radius: 999px;
 }
 
-/* ---------- Site Header (two skins) ---------- */
+/* Site Header  */
 .site-header {
   position: sticky;
   top: 0;
@@ -339,7 +339,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   content: " \2197";
 }
 
-/* ---------- Hero ---------- */
+/* Hero  */
 .hero {
   position: relative;
   background: linear-gradient(115deg, var(--navy-800) 0%, var(--purple-700) 60%, var(--purple-600) 100%);
@@ -546,7 +546,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
 
 .enquire .btn-split--inverse { align-self: flex-start; }
 
-/* ---------- Trust stats ---------- */
+/*  Trust stats  */
 .stats { padding: 3.5rem 1.25rem; max-width: var(--container); margin: 0 auto; }
 
 .stats__list {
@@ -583,7 +583,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
     font-size: 1.2475rem;
 }
 
-/* ---------- Logos ---------- */
+/*  Logos  */
 .logos { padding: 0 0 3.5rem; }
 
 .logos__title {
@@ -660,7 +660,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   object-fit: contain;
 }
 
-/* ---------- Choose the School ---------- */
+/*  Choose the School  */
 .choose { max-width: var(--container); margin: 0 auto; padding: 1rem 1.25rem 4rem; }
 
 .choose__title {
@@ -743,7 +743,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
 .choose__dots button { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--border-soft); }
 .choose__dots button[aria-selected="true"] { background: var(--gold-300); }
 
-/* ---------- Pre-schedule banner ---------- */
+/*  Pre-schedule banner */
 .preschedule {
   display: grid;
   grid-template-columns: 2fr 3fr;
@@ -822,7 +822,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   display: block;
 }
 
-/* ---------- Must-visit slider ---------- */
+/*  Must-visit slider  */
 .must-visit {
   position: relative;
   background: linear-gradient(115deg, var(--navy-900) 0%, var(--purple-700) 100%);
@@ -905,7 +905,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   transform: scale(1.1);
 }
 
-/* ---------- Scroll-reveal ---------- */
+/* Scroll-reveal  */
 .reveal {
   opacity: 0;
   transform: translateY(28px);
@@ -930,7 +930,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   height: 8rem;
 }
 
-/* ---------- Footer ---------- */
+/* Footer */
 .site-footer {
   background: linear-gradient(90deg, var(--navy-800) 0%, var(--purple-700) 100%);
   color: rgba(255, 255, 255, 0.8);
@@ -1000,9 +1000,7 @@ button { cursor: pointer; background: none; border: none; color: inherit; }
   margin-top: 1.5rem;
 }
 
-/* =========================================================
-   Responsive
-   ========================================================= */
+/* Responsive */
 
 @media (max-width: 64rem) { /* 1024px */
   .hero__inner { grid-template-columns: 1fr; }

@@ -1,7 +1,3 @@
-/* =========================================================
-   Premier Schools Exhibition — Landing Page
-   Vanilla JS. No frameworks.
-   ========================================================= */
 
 (function () {
   "use strict";
@@ -10,7 +6,7 @@
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  /* ---------------- Header skin on scroll ---------------- */
+ 
   var header = document.getElementById("siteHeader");
 
   function updateHeaderSkin() {
@@ -25,7 +21,6 @@
   window.addEventListener("scroll", updateHeaderSkin, { passive: true });
   updateHeaderSkin();
 
-  /* ---------------- Participating school logos ---------------- */
   var SCHOOLS = [
     { name: "Harrow International School", logo: "harrow_logo.jpg" },
     { name: "Shrewsbury International School", logo: "shrewberry_logo.jpg" },
@@ -52,7 +47,6 @@
   function fillLogoTrack(trackId) {
     var track = document.getElementById(trackId);
     if (!track) return;
-    // rendered twice back to back so the CSS animation loops seamlessly
     for (var pass = 0; pass < 2; pass++) {
       SCHOOLS.forEach(function (school) {
         track.appendChild(buildLogoCard(school));
@@ -63,7 +57,7 @@
   fillLogoTrack("logosTrackA");
   fillLogoTrack("logosTrackB");
 
-  /* ---------------- Hero image collage (vertical axis) ---------------- */
+
   var COLLAGE_COLUMNS = {
     a: [
       {
@@ -119,7 +113,6 @@
     var col = document.querySelector(selector);
     if (!col) return;
 
-    // rendered twice back to back so the upward scroll loops seamlessly
     for (var pass = 0; pass < 2; pass++) {
       images.forEach(function (item) {
         var img = document.createElement("img");
@@ -261,7 +254,7 @@
     autoplayMs: 6000
   });
 
-  /* ---------------- Multi-card carousel (must-visit section) ---------------- */
+
   function MultiCarousel(config) {
     this.viewport = document.getElementById(config.viewportId);
     this.track = document.getElementById(config.trackId);
@@ -371,9 +364,6 @@
     var totalWidth = this.cards.length * cardWidth + (this.cards.length - 1) * gap;
     var maxScroll = Math.max(0, totalWidth - this.viewport.clientWidth);
 
-    // Only allow indices that produce a unique scroll position.
-    // Multiple card indices can clamp to the same maxScroll pixel, causing
-    // the carousel to appear stuck and left-arrow clicks to have no effect.
     var maxIdx = maxScroll > 0 ? Math.ceil(maxScroll / step) : 0;
 
     if (i < 0) i = maxIdx;
@@ -400,7 +390,7 @@
     autoplayMs: 5000
   });
 
-  /* ---------------- Scroll-reveal (fade + slide-up) ---------------- */
+
   (function scrollReveal() {
     if (prefersReducedMotion) return;
     var elements = document.querySelectorAll(".reveal");
@@ -416,7 +406,7 @@
     Array.prototype.forEach.call(elements, function (el) { observer.observe(el); });
   })();
 
-  /* ---------------- Choose-the-school: mobile slider dots ---------------- */
+
   (function chooseSliderDots() {
     var list = document.getElementById("chooseList");
     var dotsWrap = document.getElementById("chooseDots");

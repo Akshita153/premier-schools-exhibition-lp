@@ -2,7 +2,7 @@
 
 A fully responsive, accessible landing page built from a Figma design as a frontend take-home assignment. No frameworks — semantic HTML5, custom CSS (BEM), and vanilla JavaScript for all interactive behaviour.
 
-**[Live Demo →] *
+**[Live Demo → https://premier-schools-exhibition-srv.netlify.app/] *
 
 ---
 
@@ -66,7 +66,7 @@ Or just open `index.html` directly in a browser.
 
 ## 🔤 Fonts
 
-Design fonts are **Open Sans** (body) and **Museo Sans** (headings). Open Sans is on Google Fonts and used as-is. Museo Sans is a paid commercial font (exljbris foundry) with no Google Fonts equivalent, so **Poppins** stands in for it here — closest free match for the bold, rounded headline weight. If you have Adobe Fonts (via Creative Cloud), swap in the real Museo Sans for an exact match.
+Design fonts are **Open Sans** (body) and **Museo Sans** (headings). Museo Sans is a paid commercial font (exljbris foundry) with no free equivalent available, so **Open Sans** is used throughout — both body and headings — as a single consistent typeface. If you have Adobe Fonts (via Creative Cloud) or the licensed Museo Sans file, swap it in for `--font-display` to match the original design exactly.
 
 ## Browser/device testing checklist
 
