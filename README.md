@@ -64,6 +64,18 @@ Or just open `index.html` directly in a browser.
 | `< 768px` | Card grids become swipeable sliders with pagination dots |
 | `< 576px` | Stacked badges, tighter spacing |
 
+## 🔤 Fonts
+
+Design fonts are **Open Sans** (body) and **Museo Sans** (headings). Open Sans is on Google Fonts and used as-is. Museo Sans is a paid commercial font (exljbris foundry) with no Google Fonts equivalent, so **Poppins** stands in for it here — closest free match for the bold, rounded headline weight. If you have Adobe Fonts (via Creative Cloud), swap in the real Museo Sans for an exact match.
+
+## Browser/device testing checklist
+
+- [ ] Chrome, Firefox, Safari, Edge — latest 2 versions
+- [ ] iOS Safari + Android Chrome (touch swipe on all sliders)
+- [ ] Run axe DevTools pass
+- [ ] Validate HTML via validator.w3.org
+- [ ] Test with `prefers-reduced-motion: reduce` enabled
+
 
 ## 📄 License
 
